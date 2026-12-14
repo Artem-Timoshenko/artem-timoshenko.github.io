@@ -8,6 +8,24 @@
 #   bib:     local .bib file (e.g., /assets/bib/foo.bib)
 # Renders in this order: pdf · journal · ssrn · bib
 
+# === Forthcoming ===
+
+- year: 2026
+  status: fc
+  title: "Store-Entry Coupons: A Large-Scale Field Experiment"
+  authors:
+    - "Sebastian Gabel"
+    - "Duncan Simester"
+    - "Artem Timoshenko"
+  venue: "Management Science"
+  tldr: >-
+    A field experiment with 100+ CPG brands shows when store-entry coupons actually
+    drive incremental purchases — and provides evidence of store switching
+    behavior.
+  links:
+    pdf: "/assets/papers/In Store Coupons October 2026.pdf"
+    ssrn: ""
+
 # === Working papers / under review ===
 
 - year: 2026
@@ -17,7 +35,7 @@
     - "Artem Timoshenko"
     - "Chengfeng Mao"
     - "John R. Hauser"
-  venue: "Under review"
+  venue: "Under review at Journal of Marketing"
   tldr: >-
     With supervised fine-tuning, LLMs can extract customer needs from
     open-ended feedback on par with professional analysts — bringing
@@ -32,7 +50,7 @@
   authors:
     - "Artem Timoshenko"
     - "Caio Waisman"
-  venue: "Under review"
+  venue: "Major revision at Management Science"
   tldr: >-
     A new framework for estimating CATEs by focusing on the profit-maximizing decisions rather than statistical fit alone. We show that
     standard "plug-in optimization" and "direct policy learning" are not
@@ -48,7 +66,7 @@
     - "Xuekang Wu"
     - "Guy Aridor"
     - "Artem Timoshenko"
-  venue: "Under review"
+  venue: "Revise & resubmit at Information Systems Research"
   tldr: >-
     AI image tools don't have to flatten design work. With the right workflow,
     they can improve designer collaborations, lifting both the originality and
@@ -65,7 +83,7 @@
     - "Marat Ibragimov"
     - "Duncan Simester"
     - "Artem Timoshenko"
-  venue: "Under review"
+  venue: "Major revision at Journal of Marketing Research"
   tldr: >-
     Firms can reuse information across marketing experiments to improve targeting policies, turning
     experimental databases into a strategic asset.
@@ -75,21 +93,41 @@
 
 - year: 2026
   status: wp
-  title: "Store-Entry Coupons: A Large-Scale Field Experiment"
+  title: "Innovating with Generative AI: A Human Bottleneck Framework"
   authors:
-    - "Sebastian Gabel"
-    - "Duncan Simester"
+    - "Julian De Freitas"
+    - "Ayelet Israeli"
+    - "Gideon Nave"
     - "Artem Timoshenko"
-  venue: "Under review"
+    - "Olivier Toubia"
+  venue: "Under review at International Journal of Research in Marketing (invited paper)"
   tldr: >-
-    A field experiment with 100+ CPG brands shows when store-entry coupons actually
-    drive incremental purchases — and provides evidence of store switching
-    behavior.
+    A framework for generative AI in innovation built around the human
+    bottlenecks at each stage of the process — where AI eases a constraint,
+    where it deepens one, and which constraints are likely to endure.
   links:
-    pdf: "/assets/papers/In Store Coupons October 2026.pdf"
-    ssrn: ""
+    # arXiv preprint. Kept under "journal" because external links there are used as-is.
+    journal: "https://arxiv.org/abs/2608.07504"
 
 # === Published ===
+
+- year: 2026
+  status: pub
+  title: "Research: The Innovation Problems AI Can't Solve"
+  authors:
+    - "Julian De Freitas"
+    - "Ayelet Israeli"
+    - "Gideon Nave"
+    - "Artem Timoshenko"
+    - "Olivier Toubia"
+  venue: "Harvard Business Review (online), August 14, 2026"
+  tldr: >-
+    Generative AI speeds up innovation work, but used by default it can
+    narrow ideas and distance teams from customers. We explain which
+    innovation bottlenecks AI relieves and which still call for human
+    judgment.
+  links:
+    journal: "https://hbr.org/2026/08/research-the-innovation-problems-ai-cant-solve"
 
 - year: 2025
   status: pub
