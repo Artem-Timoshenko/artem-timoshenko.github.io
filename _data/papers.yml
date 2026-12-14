@@ -30,7 +30,7 @@
 
 - year: 2026
   status: wp
-  title: "Transforming the Voice of the Customer: Large Language Models for Identifying Customer Needs"
+  title: "Transforming the Voice of the Customer by Automating Customer Need Abstraction"
   authors:
     - "Artem Timoshenko"
     - "Chengfeng Mao"
@@ -41,7 +41,7 @@
     open-ended feedback on par with professional analysts — bringing
     voice-of-the-customer research within reach of smaller teams.
   links:
-    pdf: "/assets/papers/GPT VOC Jan 2026 SSRN.pdf"
+    pdf: "/assets/papers/GPT VOC Paper Nov 2 2026.pdf"
     ssrn: ""
 
 - year: 2026
@@ -100,7 +100,7 @@
     - "Gideon Nave"
     - "Artem Timoshenko"
     - "Olivier Toubia"
-  venue: "Under review at International Journal of Research in Marketing (invited paper)"
+  venue: "Under review at International Journal of Research in Marketing"
   tldr: >-
     A framework for generative AI in innovation built around the human
     bottlenecks at each stage of the process — where AI eases a constraint,

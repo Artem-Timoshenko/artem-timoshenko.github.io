@@ -258,6 +258,33 @@ img { max-width: 100%; display: block; }
   padding: 0;
 }
 
+/* Working Papers: click-to-open panel below the publications list.
+   The summary reuses the .column-label look, with a +/− marker. */
+.paper-group {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule-soft);
+}
+.paper-group-label {
+  margin-bottom: 0;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.paper-group-label::-webkit-details-marker { display: none; }
+.paper-group-label::before {
+  content: "+";
+  display: inline-block;
+  width: 14px;
+  font-weight: 400;
+}
+.paper-group[open] > .paper-group-label::before { content: "\2212"; }
+.paper-group[open] > .paper-group-label { margin-bottom: 20px; }
+.paper-group-label:hover { text-decoration: underline; text-underline-offset: 4px; }
+.paper-group-count { color: var(--ink-soft); }
+
 .paper {
   display: grid;
   grid-template-columns: 60px 1fr 110px;
