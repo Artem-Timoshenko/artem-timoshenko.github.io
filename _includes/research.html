@@ -1,7 +1,7 @@
 {%- assign me = site.data.profile.name -%}
 {%- comment -%}
   Publications (status pub or fc) are listed first; Working Papers (status wp)
-  follow in a collapsible panel.
+  follow under their own header.
   Order within each group follows _data/papers.yml.
 {%- endcomment -%}
 {%- assign publications = site.data.papers | where_exp: "p", "p.status != 'wp'" -%}
@@ -19,16 +19,12 @@
     {%- endfor -%}
   </ol>
 
-  {%- comment -%}
-    Working papers sit in a click-to-open panel, closed by default.
-    Add the `open` attribute to <details> to have it start expanded.
-  {%- endcomment -%}
-  <details class="paper-group" id="working-papers">
-    <summary class="column-label paper-group-label">Working Papers <span class="paper-group-count">({{ working | size }})</span></summary>
+  <div class="paper-group" id="working-papers">
+    <div class="column-label paper-group-label">Working Papers</div>
     <ol class="paper-list" id="working-paper-list">
       {%- for p in working -%}
         {% include paper.html p=p %}
       {%- endfor -%}
     </ol>
-  </details>
+  </div>
 </section>
